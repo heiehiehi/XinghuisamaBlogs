@@ -32,7 +32,7 @@
     "highlight.js": "^11.11.1",
     "katex": "^0.16.45",
     "lucide-react": "^1.7.0",
-    "next": "16.2.1",
+    "next": "16.4.5",
     "next-themes": "^0.4.6",
     "openai": "^6.33.0",
     "react": "19.2.4",
